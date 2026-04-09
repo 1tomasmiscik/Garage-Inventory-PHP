@@ -1,0 +1,70 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Vite build output
+/public/build/
+/public/hot
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+*.local
+
+# Laravel storage - ignore contents but keep directories and .gitkeep files
+/storage/app/*
+!/storage/app/.gitkeep
+!/storage/app/public/
+/storage/app/public/*
+!/storage/app/public/.gitkeep
+
+/storage/framework/cache/data/*
+!/storage/framework/cache/data/.gitkeep
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+/storage/framework/testing/*
+!/storage/framework/testing/.gitkeep
+/storage/framework/views/*
+!/storage/framework/views/.gitkeep
+
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# Keep other storage subdirectories
+!/storage/debugbar/
+/storage/debugbar/*
+!/storage/debugbar/.gitkeep
+
+# Laravel keys
+/storage/*.key
+
+# PHPUnit cache
+.phpunit.result.cache
+.phpunit.cache
+
+# Coverage reports
+/coverage/
+/storage/coverage/
+
+# OS / Editor / IDE
+.DS_Store
+Thumbs.db
+/.idea/
+/.vscode/
+/*.code-workspace
+/.fleet/
+
+# Composer / Node lock files should be committed (uncomment to ignore if desired)
+# composer.lock
+# package-lock.json
+# pnpm-lock.yaml
+# yarn.lock
+
+# Misc build logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# SQLite (if used locally)
+database/*.sqlite
